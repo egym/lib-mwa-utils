@@ -1,5 +1,11 @@
 # @egym/mwa-utils
 
+## 0.8.5
+
+### Patch Changes
+
+- Relax the `@capacitor/core` peer dependency range to allow 9.x releases and the `@ionic/portals` peer dependency range to allow 0.14.x releases.
+
 ## 0.8.4
 
 ### Patch Changes

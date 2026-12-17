@@ -73,12 +73,12 @@ The following functions that implement the MWA Flows are available:
 
 `@egym/mwa-utils` uses the peer dependencies installed by the consuming MWA:
 
-- `@capacitor/core` 4.1 through 8.x
-- `@ionic/portals` 0.9 through 0.13.x
+- `@capacitor/core` 4.1 through 9.x
+- `@ionic/portals` 0.9 through 0.14.x
 - `@egym/mwa-logger` 0.2.8 through 0.4.x
 
 The peer versions must also satisfy each other's compatibility requirements.
-In particular, Ionic Portals 0.13 requires Capacitor 8.
+In particular, Ionic Portals 0.13 requires Capacitor 8 and Ionic Portals 0.14 requires Capacitor 9.
 
 ## Legacy Android fallback
 
